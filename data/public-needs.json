@@ -1,7 +1,25 @@
 {
   "ok": true,
-  "generatedAt": "2026-10-29T01:28:31.047Z",
+  "generatedAt": "2026-12-25T00:52:28.780Z",
   "items": [
+    {
+      "id": "caf6c41a-a00f-40d4-857e-183d9a88dee3",
+      "createdAt": "2026-12-25 09:32:34",
+      "date": "2026-12-25T00:32:34.000Z",
+      "status": "有効",
+      "visibility": "public",
+      "publicStatus": "公開",
+      "area": "御所ケ丘",
+      "timeBand": "日中",
+      "personType": "高齢者",
+      "purposeCategory": "お買い物・用事",
+      "purposeDetail": "通院",
+      "fromPlace": "御所ケ丘",
+      "toPlace": "湘南鎌倉病院　藤沢　大船",
+      "story": "御所ケ丘は坂の勾配がキツく帰宅時はとてもキツイです。",
+      "heardFrom": "自身です。",
+      "nickname": "kaz"
+    },
     {
       "id": "61635f2f-ab81-4dbf-95fc-60e1960e0fe2",
       "createdAt": "2026-10-29 09:22:39",
